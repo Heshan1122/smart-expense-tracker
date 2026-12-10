@@ -1,0 +1,7 @@
+backend/node_modules/
+node_modules/
+.env
+frontend/build/
+frontend/.dart_tool/
+build/
+.dart_tool/
